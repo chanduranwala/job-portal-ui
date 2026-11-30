@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Tooltip } from "./Tooltip";
 
 const Footer = () => {
   return (
@@ -149,10 +150,15 @@ const Footer = () => {
                 <span className="relative z-10">Terms of Service</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
-                <span className="relative z-10">Cookie Policy</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+              <Tooltip
+                title="Cookie Policy"
+                content="We use essential cookies and local storage to keep you signed in and remember your theme and saved jobs. We don't use cookies to track you or sell your data. You can clear them anytime from your browser settings."
+              >
+                <span className="group relative cursor-help hover:text-white transition-colors duration-300">
+                  <span className="relative z-10">Cookie Policy</span>
+                  <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                </span>
+              </Tooltip>
               <Link
                 to="/contact"
                 className="group relative hover:text-white transition-colors duration-300"
